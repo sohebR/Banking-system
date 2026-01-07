@@ -94,6 +94,8 @@ banking-system/
 ├── docs/
 │   └── database-schema.sql
 └── README.md
+```
+
 ⚙️ Setup & Run
 ✅ Prerequisites
 Java 17+
